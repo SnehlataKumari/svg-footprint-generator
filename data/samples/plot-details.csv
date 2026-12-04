@@ -1,0 +1,13 @@
+hotspotId,zone,plotLabel,mdTypology,facadeOption,status,mdPlotArea,gfa,parking,confirmed
+MT01-V2-001,Zone A,MT01-V2-001,Villa 4BR,Type1,Available,420,310,2,TRUE
+MT01-V3-002,Zone A,MT01-V3-002,Villa 5BR,Type2,Booked,432,318,3,TRUE
+MT01-V1-003,Zone A,MT01-V1-003,Villa 3BR,Type1,Sold,444,326,2,TRUE
+MT01-V2-004,Zone A,MT01-V2-004,Villa 4BR,Type2,Available,456,334,3,TRUE
+MT01-V3-005,Zone A,MT01-V3-005,Villa 5BR,Type1,Booked,468,342,2,TRUE
+MT01-V1-006,Zone A,MT01-V1-006,Villa 3BR,Type2,Sold,480,350,3,TRUE
+MT01-V2-007,Zone A,MT01-V2-007,Villa 4BR,Type1,Available,492,358,2,TRUE
+MT01-V3-008,Zone A,MT01-V3-008,Villa 5BR,Type2,Booked,504,366,3,TRUE
+MT01-V1-009,Zone A,MT01-V1-009,Villa 3BR,Type1,Sold,516,374,2,TRUE
+MT01-V2-010,Zone A,MT01-V2-010,Villa 4BR,Type2,Available,528,382,3,TRUE
+MT01-V3-011,Zone A,MT01-V3-011,Villa 5BR,Type1,Booked,540,390,2,TRUE
+MT01-V1-012,Zone A,MT01-V1-012,Villa 3BR,Type2,Sold,552,398,3,TRUE
