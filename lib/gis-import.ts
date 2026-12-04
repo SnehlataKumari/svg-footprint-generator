@@ -8,7 +8,7 @@ import { blobUpload, DIRECT_BYTES } from "./upload";
  * rendered + its labels, as poppler would give them), app/api/import-facilities
  * runs scripts/import-facilities.mjs on everything and returns the project,
  * and the browser stores it with its images. `npm run dev` sends the files
- * as they are instead (components/editor/import-facilities.tsx).
+ * as they are instead (components/organisms/editor/import-facilities.tsx).
  *
  * facilitiesForScene: the same, for one scene of the open project — the
  * facilities lying on its image, placed by the image's world file, or without
