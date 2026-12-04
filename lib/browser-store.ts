@@ -69,8 +69,11 @@ export function imageUrl(src: string): string {
 export async function storeImage(file: Blob, name: string): Promise<string> {
   const safe = name.toLowerCase().replace(/[^a-z0-9._-]+/g, "-").slice(-60);
   const src = `${LOCAL_PREFIX}${crypto.randomUUID().slice(0, 8)}-${safe}`;
-  await put("images", src, file);
-  urls.set(src, URL.createObjectURL(file));
+  // Copy the bytes: a picked File is only a pointer to the file on disk, and breaks
+  // (ERR_UPLOAD_FILE_CHANGED) if that file is edited or replaced afterwards.
+  const copy = new Blob([await file.arrayBuffer()], { type: file.type });
+  await put("images", src, copy);
+  urls.set(src, URL.createObjectURL(copy));
   return src;
 }
 

@@ -244,3 +244,34 @@ async function search(
   if (!winner) return { error: "No match found" };
   return { transform: [winner.a, 0, winner.c, 0, winner.e, winner.f], score: winner.s };
 }
+
+/**
+ * Is an automatic placement trustworthy? Returns a warning for the user, or null.
+ * Bad signs: a low similarity score, a match found by edges alone (the pictures
+ * themselves didn't correlate), or most of the reference landing outside
+ * the image (the matcher locked onto a repeating pattern or the wrong spot).
+ */
+export function placementWarning(transform: Affine, score: number, method?: string): string | null {
+  const [a, b, c, d, e, f] = transform;
+  const corners = [
+    [0, 0],
+    [100, 0],
+    [100, 100],
+    [0, 100],
+  ].map(([x, y]) => [a * x + b * y + c, d * x + e * y + f]);
+  const xs = corners.map((p) => p[0]);
+  const ys = corners.map((p) => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const area = Math.max(1e-6, (x1 - x0) * (y1 - y0));
+  const inside = Math.max(0, Math.min(x1, 100) - Math.max(x0, 0)) * Math.max(0, Math.min(y1, 100) - Math.max(y0, 0));
+  if (inside / area < 0.5) {
+    return "The reference ended up mostly outside your image — this match is probably wrong. Add matching points (3+ spots that are the same on both), or type the position by hand.";
+  }
+  if (method === "edges") {
+    return `Matched by edges only (similarity ${(score * 100).toFixed(0)}%), not by the pictures — that is a guess when the two images differ. Check the Overlay view; if the lines don't sit on the plots, add matching points.`;
+  }
+  if (score < 0.5) {
+    return `Low confidence (similarity ${(score * 100).toFixed(0)}%) — check the Overlay view; if the lines don't sit on the plots, add matching points.`;
+  }
+  return null;
+}

@@ -130,6 +130,8 @@ export interface TraceImage {
   opacity?: number;
   /** Placement locked — no handles, so it can't be moved by accident. */
   locked?: boolean;
+  /** The user has placed it (even exactly on top, which equals the default transform). */
+  placed?: boolean;
 }
 
 export interface Scene {
