@@ -52,14 +52,27 @@ There is no test suite. Verify with lint + type-check, the generators'
   import reads the PDF in the browser with pdf.js, `lib/gis-import.ts`) and
   stores the result. The generators are spawned, so `next.config.ts`
   `outputFileTracingIncludes` ships them and their packages with the routes.
-- Hosted editor (production, or `/editor?browser` in dev): `components/editor/browser-editor.tsx`
+- Hosted editor (production, or `/editor?browser` in dev): `components/templates/editor/browser-editor.tsx`
   + `lib/browser-store.ts` — projects and images in IndexedDB, images referenced
   as `local:<id>`. **Load every image through `imageUrl(src)`**; branch on
   `editorStorage()` for anything that would call a write API. `/preview` = the
   viewer over the browser-saved project.
-- `components/editor/` — `editor.tsx` (state, history, toolbar), `canvas.tsx`
-  (drawing, handles, detection preview), side panels, dialogs.
-- `components/viewer/` — `scene-viewer`, `shape-layer`, `interactive-map(.server|.client)`.
+- `components/` follows **atomic design** — a layer may import only from the
+  layers below it (enforced by ESLint `no-restricted-imports`):
+  - `atoms/` — smallest pieces, no composition: `styles.ts` (all Tailwind class
+    recipes — restyle the app there), `spinner`, `skeleton`, `badge`, `kbd`,
+    `hint`, `close-button`, `switch`, `pin-icon`, `copy-button`.
+  - `molecules/` — small compositions of atoms: `field`, `section`,
+    `panel-tabs`, `tooltip`, `toast`, `file-picker`, `notice`, `check-row`,
+    `slider`, `panel-header`, `error-state`, `doc-blocks`…
+  - `organisms/` — self-contained features: `editor/` (canvas, `top-bar`,
+    floating tools, project / shape panels, tool panels, dialogs), `viewer/` (`interactive-map(.server|.client)`,
+    `scene-viewer`, `shape-layer`, `details-card`), `common/` (`modal`, `dialog-shell`).
+  - `templates/` — page-level shells that own state and layout: `editor/editor.tsx`
+    (state, history, toolbar, shortcuts) + its browser / files wrappers,
+    `docs-shell`, `editor-skeleton`.
+  - Pages are `app/`. New UI: reuse an existing atom / molecule first; put a new
+    piece in the lowest layer that fits; import with the `@/components/<layer>/…` alias.
 - `lib/` — geometry, `affine`/`warp`/`auto-align` (placement), `trace` (wand /
   auto-detect, browser), `svg-export`, `contentful` + `sheet` (server-only).
 - `scripts/*.mjs` — Node image-processing generators (plots, areas, lines,
@@ -71,7 +84,7 @@ There is no test suite. Verify with lint + type-check, the generators'
 ## Conventions
 
 - Match the surrounding code: comment density, naming, Tailwind class recipes
-  from `components/ui.ts`, plain-English UI copy (what the user sees, not internals).
+  from `components/atoms/styles.ts`, plain-English UI copy (what the user sees, not internals).
 - Editor mutations go through `useHistory` (`history.set` = one undo step;
   `replace` + `checkpoint` for drags). Multi-part changes = one step.
 - Image work runs in **Node with `sharp`** (and `tesseract.js` with the bundled

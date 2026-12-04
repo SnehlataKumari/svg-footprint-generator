@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import pkg from "@/package.json";
-import { DocsShell, type DocsNavGroup } from "@/components/docs/docs-shell";
-import { Bullets, C, Callout, Code, H3, Kbd, Section, Steps, Table } from "@/components/docs/doc-ui";
+import { DocsShell, type DocsNavGroup } from "@/components/templates/docs-shell";
+import { Bullets, C, Callout, Code, H3, Kbd, Section, Steps, Table } from "@/components/molecules/doc-blocks";
 
 export const metadata: Metadata = {
   title: "Documentation · Interactive Map",
@@ -61,9 +61,9 @@ export default function DocumentationPage() {
             ["Editor", "Upload images, trace plots by hand or in one click, number them, link scenes together and save."],
             ["One data file", "Everything the site shows lives in data/project.json. Commit it and deploy."],
           ].map(([title, text]) => (
-            <div key={title} className="rounded-xl border border-neutral-200 bg-neutral-50 p-4">
-              <p className="mb-1 font-semibold text-neutral-900">{title}</p>
-              <p className="text-sm text-neutral-600">{text}</p>
+            <div key={title} className="rounded-lg border border-hairline bg-parchment p-4">
+              <p className="mb-1 font-semibold text-ink">{title}</p>
+              <p className="text-sm text-ink-48">{text}</p>
             </div>
           ))}
         </div>
@@ -90,8 +90,8 @@ npm run dev
         <Table
           head={["URL", "What it is"]}
           rows={[
-            [<Link key="u" href="/" className="text-sky-700 underline">/</Link>, "The viewer — what visitors see"],
-            [<Link key="u" href="/editor" className="text-sky-700 underline">/editor</Link>, "The editor (saves to files in dev, to the browser when deployed)"],
+            [<Link key="u" href="/" className="text-action underline">/</Link>, "The viewer — what visitors see"],
+            [<Link key="u" href="/editor" className="text-action underline">/editor</Link>, "The editor (saves to files in dev, to the browser when deployed)"],
             [<C key="u">/documentation</C>, "This page"],
           ]}
         />
@@ -120,7 +120,7 @@ npm run dev
           rows={[
             ["✎ Draw area", <Kbd key="k">P</Kbd>, <>Click the corners; click the first point or press <Kbd>Enter</Kbd> to close.</>],
             ["Wand", <Kbd key="k">W</Kbd>, "One click inside an area with clear edges."],
-            ["Auto-detect", <Kbd key="k">D</Kbd>, <>One click finds every similar area. <a href="#auto-detect" className="text-sky-700 underline">More ↓</a></>],
+            ["Auto-detect", <Kbd key="k">D</Kbd>, <>One click finds every similar area. <a href="#auto-detect" className="text-action underline">More ↓</a></>],
             ["Line", <Kbd key="k">L</Kbd>, "Routes, roads, metro lines."],
             ["Pin", <Kbd key="k">I</Kbd>, "A single marker, e.g. an amenity."],
             ["Align SVG…", "", "Load an SVG a designer traced, drag the yellow box onto the image, Apply."],
@@ -270,7 +270,7 @@ npm run dev
             [<C key="f">description</C>, "string?", "Text in the details card."],
             [<C key="f">info</C>, "object?", "Key / value rows in the details card."],
             [<C key="f">icon</C>, "string?", <>Pin icon: <C>&quot;builtin:park&quot;</C> or an image path.</>],
-            [<C key="f">style</C>, "object?", <>Overrides for this shape. <a href="#style" className="text-sky-700 underline">See Styling ↓</a></>],
+            [<C key="f">style</C>, "object?", <>Overrides for this shape. <a href="#style" className="text-action underline">See Styling ↓</a></>],
           ]}
         />
       </Section>
@@ -349,17 +349,17 @@ npm run import:facilities -- --xlsx facilities.xlsx --pdf facilities.pdf \\
         />
         <Code lang="tsx">{`
 // Server component
-import { InteractiveMapServer } from "@/components/viewer/interactive-map.server";
+import { InteractiveMapServer } from "@/components/organisms/viewer/interactive-map.server";
 
 export default function Page() {
-  return <InteractiveMapServer className="h-[600px] rounded-xl overflow-hidden" />;
+  return <InteractiveMapServer className="h-[600px] rounded-lg overflow-hidden" />;
 }
 `}</Code>
         <Code lang="tsx">{`
 // Client component
 "use client";
 import { useState } from "react";
-import { InteractiveMapClient } from "@/components/viewer/interactive-map.client";
+import { InteractiveMapClient } from "@/components/organisms/viewer/interactive-map.client";
 
 export function Explorer() {
   const [scene, setScene] = useState<string>();
@@ -367,8 +367,8 @@ export function Explorer() {
 }
 `}</Code>
         <p>
-          Live examples: <Link href="/examples/server" className="text-sky-700 underline">/examples/server</Link> and{" "}
-          <Link href="/examples/client" className="text-sky-700 underline">/examples/client</Link>.
+          Live examples: <Link href="/examples/server" className="text-action underline">/examples/server</Link> and{" "}
+          <Link href="/examples/client" className="text-action underline">/examples/client</Link>.
         </p>
       </Section>
 
@@ -438,9 +438,10 @@ app/scene/[id]/          full-screen viewer, one page per scene
 app/editor/              editor
 app/documentation/       this page
 app/api/                 project, upload, generate, plot-details…
-components/viewer/       interactive-map, scene-viewer, shape-layer, details-card
-components/editor/       editor, canvas, panels, dialogs
-components/ui.ts         shared Tailwind classes — restyle here
+components/atoms/        styles.ts (shared Tailwind classes — restyle here), spinner…
+components/molecules/    field, section, tabs, tooltip, toast, file-picker…
+components/organisms/    editor/ (canvas, panels, dialogs), viewer/ (map, scene, details)
+components/templates/    editor (state + layout), docs shell
 lib/types.ts             the data model — start reading here
 lib/style.ts             style cascade (resolveStyle)
 lib/trace.ts             wand + auto-detect
@@ -477,18 +478,18 @@ scripts/                 image-processing generators (Node + sharp)
 
       <Section id="faq" title="FAQ">
         {[
-          ["Why does the deployed editor not change the live site?", <>Production builds can&apos;t write files. The deployed <C>/editor</C> saves to your browser instead — see <a href="#hosted" className="text-sky-700 underline">Hosted editor</a>.</>],
+          ["Why does the deployed editor not change the live site?", <>Production builds can&apos;t write files. The deployed <C>/editor</C> saves to your browser instead — see <a href="#hosted" className="text-action underline">Hosted editor</a>.</>],
           ["My shapes moved after replacing the image.", "Points are percent of the image, so a different aspect ratio stretches them. Use an image with the same proportions."],
           ["Auto-detect merges neighbouring plots.", <>Lower <i>Tolerance</i>, or <Kbd>Shift</Kbd>+drag a box to work one block at a time.</>],
-          ["Where do plot status and area come from?", <>Not from <C>project.json</C> — from <C>data/plot-details/</C> and/or Contentful, joined by hotspot ID. See <a href="#plot-details" className="text-sky-700 underline">Plot details</a>.</>],
+          ["Where do plot status and area come from?", <>Not from <C>project.json</C> — from <C>data/plot-details/</C> and/or Contentful, joined by hotspot ID. See <a href="#plot-details" className="text-action underline">Plot details</a>.</>],
           ["How do I show live availability from a CRM?", <>Keep shape IDs equal to the CRM&apos;s unit numbers, fetch in the viewer and set each shape&apos;s <C>category</C> by <C>id</C> before rendering.</>],
         ].map(([q, a], i) => (
           <div key={i}>
-            <p className="font-semibold text-neutral-900">{q}</p>
+            <p className="font-semibold text-ink">{q}</p>
             <p>{a}</p>
           </div>
         ))}
-        <p className="pt-8 text-sm text-neutral-500 italic">Interactive Map documentation · v{pkg.version} · Full details in README.md.</p>
+        <p className="pt-8 text-sm text-ink-48 italic">Interactive Map documentation · v{pkg.version} · Full details in README.md.</p>
       </Section>
     </DocsShell>
   );

@@ -459,13 +459,13 @@ component. Pick the import that matches where you're rendering it:
 
 | You are in… | Import | Data comes from |
 | --- | --- | --- |
-| a **server component** (a page/layout without `"use client"`) | `InteractiveMapServer` from `@/components/viewer/interactive-map.server` | `data/project.json`, read on the server — arrives with the HTML |
-| a **client component** (`"use client"`) | `InteractiveMapClient` from `@/components/viewer/interactive-map.client` | fetched in the browser from `/api/project` (or any `src` URL returning the same JSON) |
-| either, with data you already have | `InteractiveMap` from `@/components/viewer/interactive-map` | the `project` prop — from `getProject()` (server) or `useProject()` (client) |
+| a **server component** (a page/layout without `"use client"`) | `InteractiveMapServer` from `@/components/organisms/viewer/interactive-map.server` | `data/project.json`, read on the server — arrives with the HTML |
+| a **client component** (`"use client"`) | `InteractiveMapClient` from `@/components/organisms/viewer/interactive-map.client` | fetched in the browser from `/api/project` (or any `src` URL returning the same JSON) |
+| either, with data you already have | `InteractiveMap` from `@/components/organisms/viewer/interactive-map` | the `project` prop — from `getProject()` (server) or `useProject()` (client) |
 
 ```tsx
 // Server component
-import { InteractiveMapServer } from "@/components/viewer/interactive-map.server";
+import { InteractiveMapServer } from "@/components/organisms/viewer/interactive-map.server";
 export default function Page() {
   return <InteractiveMapServer className="h-[600px] rounded-xl overflow-hidden" />;
 }
@@ -474,7 +474,7 @@ export default function Page() {
 ```tsx
 // Client component
 "use client";
-import { InteractiveMapClient } from "@/components/viewer/interactive-map.client";
+import { InteractiveMapClient } from "@/components/organisms/viewer/interactive-map.client";
 export function Explorer() {
   const [scene, setScene] = useState<string>();
   return <InteractiveMapClient sceneId={scene} onSceneChange={setScene} className="h-[600px]" />;
@@ -527,16 +527,20 @@ lib/svg-import.ts          SVG -> shapes, and the align-box maths
 lib/geometry.ts            centroid, bbox, polygon simplification
 lib/scene-tree.ts          breadcrumb / parent lookup, shape colour
 
-components/viewer/         interactive-map (+ .server / .client wrappers),
-                           scene-viewer (one scene + chrome), shape-layer,
-                           details-card
 lib/project.ts             getProject() — server only
 lib/use-project.ts         useProject() / fetchProject() — browser
-components/editor/         editor (state, toolbar, shortcuts), canvas
-                           (drawing / handles / wand / detect / numbering /
-                           align), tool-panels (Detect, Number, JSON menu),
-                           side panels
-components/ui.ts           shared Tailwind class recipes — restyle here
+components/atoms/          smallest pieces: styles.ts (shared Tailwind class
+                           recipes — restyle here), spinner, badge, kbd,
+                           close-button, switch, pin-icon…
+components/molecules/      small compositions: field, section, panel-tabs,
+                           tooltip, toast, file-picker, notice, slider…
+components/organisms/      editor/ (canvas, side panels, tool panels, dialogs),
+                           viewer/ (interactive-map + .server / .client,
+                           scene-viewer, shape-layer, details-card),
+                           common/ (modal, dialog-shell)
+components/templates/      page-level shells: editor/ (editor state + layout,
+                           browser / files wrappers), docs-shell,
+                           editor-skeleton
 ```
 
 **Coordinates:** every point is `[x, y]` in **percent of the image** (0–100),
@@ -558,8 +562,8 @@ straight in.
 - **CMS instead of the JSON file:** replace `getProject()` in
   `lib/project.ts`; keep the shape of `Project`.
 - **Translations:** add `label_ar` etc. to `Shape`, pick by locale in the viewer.
-- **Different card / branding:** `components/viewer/details-card.tsx`,
-  `components/ui.ts`.
+- **Different card / branding:** `components/organisms/viewer/details-card.tsx`,
+  `components/atoms/styles.ts`.
 
 ### Commands
 
