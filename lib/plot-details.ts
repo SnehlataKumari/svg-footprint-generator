@@ -63,7 +63,7 @@ export const UNIT_FIELDS: FieldDef[] = [
   { key: "hotspotId", label: "Hotspot ID", kind: "text", required: true, aliases: ["hotspotid", "hotspot", "polygonid", "shapeid"] },
   { key: "zone", label: "Zone", kind: "text", required: true, aliases: ["zone", "phase", "cluster"] },
   { key: "plotLabel", label: "Plot", kind: "text", required: true, aliases: ["plotlabel", "plot", "plotid", "mdplotid", "label", "unit", "unitid"] },
-  { key: "mdTypology", label: "Typology", kind: "text", required: true, values: ["Villa 6BR", "Villa 5BR", "Villa 4BR", "Villa 3BR"], aliases: ["mdtypology", "typology", "type", "villatype"] },
+  { key: "mdTypology", label: "Typology", kind: "text", required: true, values: ["Villa 6BR", "Villa 5BR", "Villa 4BR", "Villa 3BR", "Studio", "1 Bedroom", "2 Bedroom", "3 Bedroom", "4 Bedroom", "Penthouse"], aliases: ["mdtypology", "typology", "type", "villatype"] },
   { key: "facadeOption", label: "Facade", kind: "text", required: true, values: ["Type1", "Type2", "Type3", "Type4"], aliases: ["facadeoption", "facade"] },
   { key: "status", label: "Status", kind: "text", required: true, values: ["Available", "Blocked", "Booked", "Sold", "Unassigned"], aliases: ["status", "availability"] },
   { key: "mdPlotArea", label: "Plot area", kind: "number", required: true, aliases: ["mdplotarea", "plotarea", "area", "plotsize"] },

@@ -3,6 +3,49 @@
 What changed in this project and why — newest first. Add an entry with every
 change (see `CLAUDE.md` → Commits & history).
 
+## 2026-12-04 — Azure Marina: real photos for the master plan and towers
+
+The master plan and the four tower scenes were drawn illustrations; they now use
+real, free-licensed photos from Wikimedia Commons. `fetch-assets.mjs` can pin an
+exact `File:` title; the build script places the 4 building outlines on the Dubai
+Marina skyline and 8 floor bands per tower photo (slanted to follow each building).
+Old drawn master plan / tower images and the master plan trace image were removed.
+Floor plans and layouts stay drawn (no usable free real ones exist). Pin spots
+are indicative. Credits are in `licenses/asset-sources.csv`.
+
+Also removed committed scene images no project references (cluster1, al-metlaa, icons, screenshots, 2048 / dubai / Unsplash pictures) and the unused hero / aerial / interior photos (and their fetch entries and credits).
+
+Files: `scripts/fetch-assets.mjs`, `scripts/build-azure-marina.mjs`,
+`docs/azure-marina.md`, `licenses/asset-sources.csv`, `public/media/masterplan/`,
+`public/media/buildings/`, `data/projects/azure-marina-residences.json`.
+
+## 2026-12-04 — "Azure Marina (editor build)": a project made in the editor, tested with Playwright
+Built through the editor UI itself (Playwright-driven, not generated): new project,
+all 37 scenes added from images (master plan, 4 tower elevations, 32 floor plans),
+12 categories with colours / built-in icons, 4 tower polygons (3 drawn, 1 wand),
+5 amenity pins, a promenade line, 4 × 8 floor bands, 192 unit polygons, 36 scene links,
+then `data/azure-marina-units.xlsx` uploaded in *Plot details* (plots matched by
+label and renamed to hotspot IDs `A-03-01…06`, status categories added, 192 rows
+saved; 192 units match). It is now the open project; the full 37-scene generated project is filed
+as `data/projects/azure-marina-residences.json` (open it from Project → Switch).
+Files: `data/project.json`, `data/plot-details/azure-marina-editor-build.json`,
+`public/scenes/eb-*.webp`. No source code changed.
+
+## 2026-12-04 — Azure Marina Residences demo project (assets, data, Excel)
+A complete, fictional property explorer built from the ICTReD-style brief:
+master plan → 4 towers → 8 floors each (32 floor plans) → 6 units per floor
+(192 units, 12 layout types). Original artwork is drawn by
+`scripts/build-azure-marina.mjs` (SVG → sharp) from one geometry model, so
+images, shapes and records agree; it also writes the project JSON, the unit
+details JSON (keyed by hotspot ID, e.g. `A-03-05`) and `data/azure-marina-units.xlsx`.
+`scripts/fetch-assets.mjs` downloads 11 free-licensed photos from Wikimedia
+Commons (no API key) into `public/media/` and records creator / source / licence
+in `licenses/asset-sources.csv`. The plot-details Excel upload now accepts
+apartment typologies (Studio … Penthouse) besides villas. Docs:
+`docs/azure-marina.md`. `exceljs` added as a dev dependency (generator only).
+Files: `scripts/build-azure-marina.mjs`, `scripts/fetch-assets.mjs`,
+`lib/plot-details.ts`, `data/**`, `public/media/**`, `licenses/`, `package.json`.
+
 ## 2026-12-04 — Shape labels no longer squeezed to one letter
 Labels on the editor canvas were boxed to their shape, but the max width was
 `w * k` percent of an already shape-sized box, so they collapsed to a sliver

@@ -16,7 +16,9 @@
     "lines:from-reference": "node scripts/lines-from-reference.mjs",
     "amenities:from-reference": "node scripts/amenities-from-reference.mjs",
     "import:facilities": "node --max-old-space-size=12000 scripts/import-facilities.mjs",
-    "import-editor": "node scripts/import-editor.mjs"
+    "import-editor": "node scripts/import-editor.mjs",
+    "assets:fetch": "node scripts/fetch-assets.mjs",
+    "project:azure-marina": "node scripts/build-azure-marina.mjs"
   },
   "dependencies": {
     "@vercel/blob": "^2.8.2",
@@ -37,6 +39,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.5",
+    "exceljs": "^4.4.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

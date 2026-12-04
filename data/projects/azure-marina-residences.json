@@ -1,0 +1,6736 @@
+{
+  "title": "Azure Marina Residences",
+  "startScene": "masterplan",
+  "categories": [
+    {
+      "id": "available",
+      "label": "Available",
+      "color": "#22c55e"
+    },
+    {
+      "id": "booked",
+      "label": "Booked",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "blocked",
+      "label": "Blocked",
+      "color": "#94a3b8"
+    },
+    {
+      "id": "sold",
+      "label": "Sold",
+      "color": "#ef4444"
+    },
+    {
+      "id": "unassigned",
+      "label": "Unassigned",
+      "color": "#64748b"
+    },
+    {
+      "id": "tower",
+      "label": "Towers",
+      "color": "#2b7de9",
+      "style": {
+        "fillOpacity": 0.12,
+        "hoverFillOpacity": 0.5,
+        "strokeWidth": 2,
+        "label": "always",
+        "labelColor": "#ffffff",
+        "labelSize": 20
+      }
+    },
+    {
+      "id": "floor",
+      "label": "Floors",
+      "color": "#2b7de9",
+      "style": {
+        "fillOpacity": 0.04,
+        "hoverFillOpacity": 0.42,
+        "strokeWidth": 1,
+        "label": "hover"
+      }
+    },
+    {
+      "id": "leisure",
+      "label": "Pool & leisure",
+      "color": "#0ea5e9",
+      "icon": "builtin:water"
+    },
+    {
+      "id": "fitness",
+      "label": "Fitness",
+      "color": "#f43f5e",
+      "icon": "builtin:gym"
+    },
+    {
+      "id": "park",
+      "label": "Gardens",
+      "color": "#16a34a",
+      "icon": "builtin:park"
+    },
+    {
+      "id": "play",
+      "label": "Play area",
+      "color": "#f59e0b",
+      "icon": "builtin:playground"
+    },
+    {
+      "id": "dining",
+      "label": "Dining",
+      "color": "#a855f7",
+      "icon": "builtin:dining"
+    },
+    {
+      "id": "marina",
+      "label": "Marina",
+      "color": "#0891b2",
+      "icon": "builtin:info"
+    },
+    {
+      "id": "arrival",
+      "label": "Arrival & lobby",
+      "color": "#475569",
+      "icon": "builtin:landmark"
+    },
+    {
+      "id": "road",
+      "label": "Roads & promenade",
+      "color": "#64748b"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "masterplan",
+      "title": "Master plan",
+      "image": "/media/masterplan/skyline.webp",
+      "width": 2560,
+      "height": 1707,
+      "shapes": [
+        {
+          "id": "BLDG-A",
+          "label": "Tower A",
+          "kind": "polygon",
+          "category": "tower",
+          "link": "tower-a",
+          "color": "#2b7de9",
+          "points": [
+            [
+              13.57,
+              10.17
+            ],
+            [
+              18.21,
+              10.17
+            ],
+            [
+              18.21,
+              64.24
+            ],
+            [
+              13.57,
+              64.24
+            ]
+          ],
+          "description": "Tower A (Azure) — 8 floors, 6 apartments per floor, from studios to penthouses.",
+          "info": {
+            "Floors": "8",
+            "Apartments": "48",
+            "Facade": "Type1",
+            "Handover": "Q4 2028"
+          }
+        },
+        {
+          "id": "BLDG-B",
+          "label": "Tower B",
+          "kind": "polygon",
+          "category": "tower",
+          "link": "tower-b",
+          "color": "#e8743b",
+          "points": [
+            [
+              55.5,
+              7.28
+            ],
+            [
+              60.86,
+              7.28
+            ],
+            [
+              60.86,
+              67.99
+            ],
+            [
+              55.5,
+              67.99
+            ]
+          ],
+          "description": "Tower B (Coral) — 8 floors, 6 apartments per floor, from studios to penthouses.",
+          "info": {
+            "Floors": "8",
+            "Apartments": "48",
+            "Facade": "Type2",
+            "Handover": "Q4 2028"
+          }
+        },
+        {
+          "id": "BLDG-C",
+          "label": "Tower C",
+          "kind": "polygon",
+          "category": "tower",
+          "link": "tower-c",
+          "color": "#d4a537",
+          "points": [
+            [
+              71.79,
+              20.56
+            ],
+            [
+              76.79,
+              20.56
+            ],
+            [
+              76.79,
+              67.99
+            ],
+            [
+              71.79,
+              67.99
+            ]
+          ],
+          "description": "Tower C (Dune) — 8 floors, 6 apartments per floor, from studios to penthouses.",
+          "info": {
+            "Floors": "8",
+            "Apartments": "48",
+            "Facade": "Type3",
+            "Handover": "Q4 2028"
+          }
+        },
+        {
+          "id": "BLDG-D",
+          "label": "Tower D",
+          "kind": "polygon",
+          "category": "tower",
+          "link": "tower-d",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              60.86,
+              30.3
+            ],
+            [
+              65.36,
+              30.3
+            ],
+            [
+              65.36,
+              67.45
+            ],
+            [
+              60.86,
+              67.45
+            ]
+          ],
+          "description": "Tower D (Pearl) — 8 floors, 6 apartments per floor, from studios to penthouses.",
+          "info": {
+            "Floors": "8",
+            "Apartments": "48",
+            "Facade": "Type4",
+            "Handover": "Q4 2028"
+          }
+        },
+        {
+          "id": "promenade",
+          "label": "Waterfront promenade",
+          "kind": "line",
+          "category": "road",
+          "points": [
+            [
+              0,
+              71.95
+            ],
+            [
+              28.57,
+              72.38
+            ],
+            [
+              57.14,
+              71.09
+            ],
+            [
+              78.57,
+              71.52
+            ],
+            [
+              100,
+              71.95
+            ]
+          ],
+          "style": {
+            "stroke": "#f6c453",
+            "strokeWidth": 4,
+            "dash": "10 8",
+            "label": "hover"
+          }
+        },
+        {
+          "id": "amenity-pool",
+          "label": "Infinity pool & sun deck",
+          "kind": "pin",
+          "category": "leisure",
+          "points": [
+            [
+              12.86,
+              66.92
+            ]
+          ],
+          "description": "Resort-style infinity pool with sun deck, cabanas and a children's splash zone.",
+          "image": "/media/amenities/pool.webp"
+        },
+        {
+          "id": "amenity-gym",
+          "label": "Fitness club",
+          "kind": "pin",
+          "category": "fitness",
+          "points": [
+            [
+              24.64,
+              64.24
+            ]
+          ],
+          "description": "Fully equipped gym, studio and sauna. Open 5 am – 11 pm for residents.",
+          "image": "/media/amenities/gym.webp"
+        },
+        {
+          "id": "amenity-gardens",
+          "label": "Courtyard gardens",
+          "kind": "pin",
+          "category": "park",
+          "points": [
+            [
+              40,
+              69.59
+            ]
+          ],
+          "description": "Landscaped courtyard with water features and shaded seating between the towers.",
+          "image": "/media/amenities/gardens.webp"
+        },
+        {
+          "id": "amenity-play",
+          "label": "Children's play area",
+          "kind": "pin",
+          "category": "play",
+          "points": [
+            [
+              84.29,
+              70.66
+            ]
+          ],
+          "description": "Safe, shaded play area with climbing frames and soft landscaping.",
+          "image": "/media/amenities/play-area.webp"
+        },
+        {
+          "id": "amenity-dining",
+          "label": "Waterfront restaurants",
+          "kind": "pin",
+          "category": "dining",
+          "points": [
+            [
+              50,
+              71.52
+            ]
+          ],
+          "description": "A row of cafés and restaurants on the waterfront promenade.",
+          "image": "/media/amenities/restaurants.webp"
+        },
+        {
+          "id": "amenity-marina",
+          "label": "Marina & yacht berths",
+          "kind": "pin",
+          "category": "marina",
+          "points": [
+            [
+              30,
+              74.41
+            ]
+          ],
+          "description": "Private marina with berths for residents' yachts and a water-taxi stop.",
+          "image": "/media/amenities/marina.webp"
+        },
+        {
+          "id": "amenity-arrival",
+          "label": "Arrival plaza & lobby",
+          "kind": "pin",
+          "category": "arrival",
+          "points": [
+            [
+              58.21,
+              69.38
+            ]
+          ],
+          "description": "Drop-off plaza, concierge and the residents' lobby serving all four towers.",
+          "image": "/media/buildings/tower-exterior.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a",
+      "title": "Tower A · Azure",
+      "image": "/media/buildings/tower-a-photo.webp",
+      "width": 2560,
+      "height": 3413,
+      "style": {
+        "stroke": "#2b7de9"
+      },
+      "shapes": [
+        {
+          "id": "A-F08",
+          "label": "Floor 8",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f08",
+          "color": "#2b7de9",
+          "points": [
+            [
+              33,
+              10
+            ],
+            [
+              58,
+              10
+            ],
+            [
+              59.98,
+              16.27
+            ],
+            [
+              32.67,
+              16.27
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "A-F07",
+          "label": "Floor 7",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f07",
+          "color": "#2b7de9",
+          "points": [
+            [
+              32.67,
+              16.27
+            ],
+            [
+              59.98,
+              16.27
+            ],
+            [
+              62.55,
+              24.4
+            ],
+            [
+              32.24,
+              24.4
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "A-F06",
+          "label": "Floor 6",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f06",
+          "color": "#2b7de9",
+          "points": [
+            [
+              32.24,
+              24.4
+            ],
+            [
+              62.55,
+              24.4
+            ],
+            [
+              65.4,
+              33.42
+            ],
+            [
+              31.77,
+              33.42
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "5"
+          }
+        },
+        {
+          "id": "A-F05",
+          "label": "Floor 5",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f05",
+          "color": "#2b7de9",
+          "points": [
+            [
+              31.77,
+              33.42
+            ],
+            [
+              65.4,
+              33.42
+            ],
+            [
+              68.45,
+              43.08
+            ],
+            [
+              31.26,
+              43.08
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "A-F04",
+          "label": "Floor 4",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f04",
+          "color": "#2b7de9",
+          "points": [
+            [
+              31.26,
+              43.08
+            ],
+            [
+              68.45,
+              43.08
+            ],
+            [
+              71.65,
+              53.24
+            ],
+            [
+              30.72,
+              53.24
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "A-F03",
+          "label": "Floor 3",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f03",
+          "color": "#2b7de9",
+          "points": [
+            [
+              30.72,
+              53.24
+            ],
+            [
+              71.65,
+              53.24
+            ],
+            [
+              74.99,
+              63.81
+            ],
+            [
+              30.17,
+              63.81
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "A-F02",
+          "label": "Floor 2",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f02",
+          "color": "#2b7de9",
+          "points": [
+            [
+              30.17,
+              63.81
+            ],
+            [
+              74.99,
+              63.81
+            ],
+            [
+              78.45,
+              74.75
+            ],
+            [
+              29.59,
+              74.75
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "A-F01",
+          "label": "Floor 1",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-a-f01",
+          "color": "#2b7de9",
+          "points": [
+            [
+              29.59,
+              74.75
+            ],
+            [
+              78.45,
+              74.75
+            ],
+            [
+              82,
+              86
+            ],
+            [
+              29,
+              86
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tower-b",
+      "title": "Tower B · Coral",
+      "image": "/media/buildings/tower-b-photo.webp",
+      "width": 1944,
+      "height": 2592,
+      "style": {
+        "stroke": "#e8743b"
+      },
+      "shapes": [
+        {
+          "id": "B-F08",
+          "label": "Floor 8",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f08",
+          "color": "#e8743b",
+          "points": [
+            [
+              34,
+              8
+            ],
+            [
+              65,
+              8
+            ],
+            [
+              65.87,
+              13.36
+            ],
+            [
+              33.53,
+              13.36
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "5"
+          }
+        },
+        {
+          "id": "B-F07",
+          "label": "Floor 7",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f07",
+          "color": "#e8743b",
+          "points": [
+            [
+              33.53,
+              13.36
+            ],
+            [
+              65.87,
+              13.36
+            ],
+            [
+              67.14,
+              21.2
+            ],
+            [
+              32.85,
+              21.2
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "B-F06",
+          "label": "Floor 6",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f06",
+          "color": "#e8743b",
+          "points": [
+            [
+              32.85,
+              21.2
+            ],
+            [
+              67.14,
+              21.2
+            ],
+            [
+              68.63,
+              30.35
+            ],
+            [
+              32.04,
+              30.35
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "B-F05",
+          "label": "Floor 5",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f05",
+          "color": "#e8743b",
+          "points": [
+            [
+              32.04,
+              30.35
+            ],
+            [
+              68.63,
+              30.35
+            ],
+            [
+              70.28,
+              40.49
+            ],
+            [
+              31.16,
+              40.49
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "1"
+          }
+        },
+        {
+          "id": "B-F04",
+          "label": "Floor 4",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f04",
+          "color": "#e8743b",
+          "points": [
+            [
+              31.16,
+              40.49
+            ],
+            [
+              70.28,
+              40.49
+            ],
+            [
+              72.06,
+              51.42
+            ],
+            [
+              30.2,
+              51.42
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "5"
+          }
+        },
+        {
+          "id": "B-F03",
+          "label": "Floor 3",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f03",
+          "color": "#e8743b",
+          "points": [
+            [
+              30.2,
+              51.42
+            ],
+            [
+              72.06,
+              51.42
+            ],
+            [
+              73.94,
+              63.04
+            ],
+            [
+              29.18,
+              63.04
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "B-F02",
+          "label": "Floor 2",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f02",
+          "color": "#e8743b",
+          "points": [
+            [
+              29.18,
+              63.04
+            ],
+            [
+              73.94,
+              63.04
+            ],
+            [
+              75.93,
+              75.25
+            ],
+            [
+              28.12,
+              75.25
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "B-F01",
+          "label": "Floor 1",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-b-f01",
+          "color": "#e8743b",
+          "points": [
+            [
+              28.12,
+              75.25
+            ],
+            [
+              75.93,
+              75.25
+            ],
+            [
+              78,
+              88
+            ],
+            [
+              27,
+              88
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tower-c",
+      "title": "Tower C · Dune",
+      "image": "/media/buildings/tower-c-photo.webp",
+      "width": 2560,
+      "height": 3413,
+      "style": {
+        "stroke": "#d4a537"
+      },
+      "shapes": [
+        {
+          "id": "C-F08",
+          "label": "Floor 8",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f08",
+          "color": "#d4a537",
+          "points": [
+            [
+              24,
+              2
+            ],
+            [
+              53,
+              2
+            ],
+            [
+              52.63,
+              9.32
+            ],
+            [
+              23.08,
+              9.32
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "5"
+          }
+        },
+        {
+          "id": "C-F07",
+          "label": "Floor 7",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f07",
+          "color": "#d4a537",
+          "points": [
+            [
+              23.08,
+              9.32
+            ],
+            [
+              52.63,
+              9.32
+            ],
+            [
+              52.19,
+              18.25
+            ],
+            [
+              21.97,
+              18.25
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "C-F06",
+          "label": "Floor 6",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f06",
+          "color": "#d4a537",
+          "points": [
+            [
+              21.97,
+              18.25
+            ],
+            [
+              52.19,
+              18.25
+            ],
+            [
+              51.71,
+              27.9
+            ],
+            [
+              20.76,
+              27.9
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "1"
+          }
+        },
+        {
+          "id": "C-F05",
+          "label": "Floor 5",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f05",
+          "color": "#d4a537",
+          "points": [
+            [
+              20.76,
+              27.9
+            ],
+            [
+              51.71,
+              27.9
+            ],
+            [
+              51.2,
+              38.05
+            ],
+            [
+              19.49,
+              38.05
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "C-F04",
+          "label": "Floor 4",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f04",
+          "color": "#d4a537",
+          "points": [
+            [
+              19.49,
+              38.05
+            ],
+            [
+              51.2,
+              38.05
+            ],
+            [
+              50.67,
+              48.6
+            ],
+            [
+              18.18,
+              48.6
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "C-F03",
+          "label": "Floor 3",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f03",
+          "color": "#d4a537",
+          "points": [
+            [
+              18.18,
+              48.6
+            ],
+            [
+              50.67,
+              48.6
+            ],
+            [
+              50.13,
+              59.47
+            ],
+            [
+              16.82,
+              59.47
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "2"
+          }
+        },
+        {
+          "id": "C-F02",
+          "label": "Floor 2",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f02",
+          "color": "#d4a537",
+          "points": [
+            [
+              16.82,
+              59.47
+            ],
+            [
+              50.13,
+              59.47
+            ],
+            [
+              49.57,
+              70.61
+            ],
+            [
+              15.42,
+              70.61
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "C-F01",
+          "label": "Floor 1",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-c-f01",
+          "color": "#d4a537",
+          "points": [
+            [
+              15.42,
+              70.61
+            ],
+            [
+              49.57,
+              70.61
+            ],
+            [
+              49,
+              82
+            ],
+            [
+              14,
+              82
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tower-d",
+      "title": "Tower D · Pearl",
+      "image": "/media/buildings/tower-d-photo.webp",
+      "width": 2560,
+      "height": 3838,
+      "style": {
+        "stroke": "#1f9d8b"
+      },
+      "shapes": [
+        {
+          "id": "D-F08",
+          "label": "Floor 8",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f08",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              54,
+              8
+            ],
+            [
+              92,
+              8
+            ],
+            [
+              92.43,
+              11.23
+            ],
+            [
+              51.49,
+              11.23
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "4"
+          }
+        },
+        {
+          "id": "D-F07",
+          "label": "Floor 7",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f07",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              51.49,
+              11.23
+            ],
+            [
+              92.43,
+              11.23
+            ],
+            [
+              93.31,
+              17.79
+            ],
+            [
+              46.38,
+              17.79
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "5"
+          }
+        },
+        {
+          "id": "D-F06",
+          "label": "Floor 6",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f06",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              46.38,
+              17.79
+            ],
+            [
+              93.31,
+              17.79
+            ],
+            [
+              94.5,
+              26.74
+            ],
+            [
+              39.43,
+              26.74
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "D-F05",
+          "label": "Floor 5",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f05",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              39.43,
+              26.74
+            ],
+            [
+              94.5,
+              26.74
+            ],
+            [
+              95.96,
+              37.69
+            ],
+            [
+              30.91,
+              37.69
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "2"
+          }
+        },
+        {
+          "id": "D-F04",
+          "label": "Floor 4",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f04",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              30.91,
+              37.69
+            ],
+            [
+              95.96,
+              37.69
+            ],
+            [
+              97.66,
+              50.43
+            ],
+            [
+              21,
+              50.43
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        },
+        {
+          "id": "D-F03",
+          "label": "Floor 3",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f03",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              21,
+              50.43
+            ],
+            [
+              97.66,
+              50.43
+            ],
+            [
+              99.57,
+              64.8
+            ],
+            [
+              9.82,
+              64.8
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "2"
+          }
+        },
+        {
+          "id": "D-F02",
+          "label": "Floor 2",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f02",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              9.82,
+              64.8
+            ],
+            [
+              99.57,
+              64.8
+            ],
+            [
+              100,
+              80.69
+            ],
+            [
+              0,
+              80.69
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "2"
+          }
+        },
+        {
+          "id": "D-F01",
+          "label": "Floor 1",
+          "kind": "polygon",
+          "category": "floor",
+          "link": "tower-d-f01",
+          "color": "#1f9d8b",
+          "points": [
+            [
+              0,
+              80.69
+            ],
+            [
+              100,
+              80.69
+            ],
+            [
+              100,
+              98
+            ],
+            [
+              0,
+              98
+            ]
+          ],
+          "info": {
+            "Apartments": "6",
+            "Available now": "3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f01",
+      "title": "Tower A · Floor 1",
+      "image": "/media/plans/floor-a-01.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-01-01",
+          "label": "A-0101",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "A-01-02",
+          "label": "A-0102",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "A-01-03",
+          "label": "A-0103",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "A-01-04",
+          "label": "A-0104",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "A-01-05",
+          "label": "A-0105",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "A-01-06",
+          "label": "A-0106",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f02",
+      "title": "Tower A · Floor 2",
+      "image": "/media/plans/floor-a-02.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-02-01",
+          "label": "A-0201",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "A-02-02",
+          "label": "A-0202",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "A-02-03",
+          "label": "A-0203",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "A-02-04",
+          "label": "A-0204",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "A-02-05",
+          "label": "A-0205",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "A-02-06",
+          "label": "A-0206",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f03",
+      "title": "Tower A · Floor 3",
+      "image": "/media/plans/floor-a-03.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-03-01",
+          "label": "A-0301",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "A-03-02",
+          "label": "A-0302",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "A-03-03",
+          "label": "A-0303",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "A-03-04",
+          "label": "A-0304",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "A-03-05",
+          "label": "A-0305",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "A-03-06",
+          "label": "A-0306",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f04",
+      "title": "Tower A · Floor 4",
+      "image": "/media/plans/floor-a-04.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-04-01",
+          "label": "A-0401",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "A-04-02",
+          "label": "A-0402",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "A-04-03",
+          "label": "A-0403",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "A-04-04",
+          "label": "A-0404",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "A-04-05",
+          "label": "A-0405",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "A-04-06",
+          "label": "A-0406",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f05",
+      "title": "Tower A · Floor 5",
+      "image": "/media/plans/floor-a-05.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-05-01",
+          "label": "A-0501",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "A-05-02",
+          "label": "A-0502",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "A-05-03",
+          "label": "A-0503",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "A-05-04",
+          "label": "A-0504",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "A-05-05",
+          "label": "A-0505",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "A-05-06",
+          "label": "A-0506",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f06",
+      "title": "Tower A · Floor 6",
+      "image": "/media/plans/floor-a-06.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-06-01",
+          "label": "A-0601",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "A-06-02",
+          "label": "A-0602",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "A-06-03",
+          "label": "A-0603",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "A-06-04",
+          "label": "A-0604",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "A-06-05",
+          "label": "A-0605",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "A-06-06",
+          "label": "A-0606",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f07",
+      "title": "Tower A · Floor 7",
+      "image": "/media/plans/floor-a-07.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-07-01",
+          "label": "A-0701",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "A-07-02",
+          "label": "A-0702",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "A-07-03",
+          "label": "A-0703",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "A-07-04",
+          "label": "A-0704",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "A-07-05",
+          "label": "A-0705",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "A-07-06",
+          "label": "A-0706",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-a-f08",
+      "title": "Tower A · Floor 8",
+      "image": "/media/plans/floor-a-08.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "A-08-01",
+          "label": "A-0801",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "A-08-02",
+          "label": "A-0802",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "A-08-03",
+          "label": "A-0803",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "A-08-04",
+          "label": "A-0804",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        },
+        {
+          "id": "A-08-05",
+          "label": "A-0805",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "A-08-06",
+          "label": "A-0806",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f01",
+      "title": "Tower B · Floor 1",
+      "image": "/media/plans/floor-b-01.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-01-01",
+          "label": "B-0101",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "B-01-02",
+          "label": "B-0102",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "B-01-03",
+          "label": "B-0103",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "B-01-04",
+          "label": "B-0104",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "B-01-05",
+          "label": "B-0105",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "B-01-06",
+          "label": "B-0106",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f02",
+      "title": "Tower B · Floor 2",
+      "image": "/media/plans/floor-b-02.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-02-01",
+          "label": "B-0201",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "B-02-02",
+          "label": "B-0202",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "B-02-03",
+          "label": "B-0203",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "B-02-04",
+          "label": "B-0204",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "B-02-05",
+          "label": "B-0205",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "B-02-06",
+          "label": "B-0206",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f03",
+      "title": "Tower B · Floor 3",
+      "image": "/media/plans/floor-b-03.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-03-01",
+          "label": "B-0301",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "B-03-02",
+          "label": "B-0302",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "B-03-03",
+          "label": "B-0303",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "B-03-04",
+          "label": "B-0304",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "B-03-05",
+          "label": "B-0305",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "B-03-06",
+          "label": "B-0306",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f04",
+      "title": "Tower B · Floor 4",
+      "image": "/media/plans/floor-b-04.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-04-01",
+          "label": "B-0401",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "B-04-02",
+          "label": "B-0402",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "B-04-03",
+          "label": "B-0403",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "B-04-04",
+          "label": "B-0404",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "B-04-05",
+          "label": "B-0405",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "B-04-06",
+          "label": "B-0406",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f05",
+      "title": "Tower B · Floor 5",
+      "image": "/media/plans/floor-b-05.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-05-01",
+          "label": "B-0501",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "B-05-02",
+          "label": "B-0502",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "B-05-03",
+          "label": "B-0503",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "B-05-04",
+          "label": "B-0504",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "B-05-05",
+          "label": "B-0505",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "B-05-06",
+          "label": "B-0506",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f06",
+      "title": "Tower B · Floor 6",
+      "image": "/media/plans/floor-b-06.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-06-01",
+          "label": "B-0601",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "B-06-02",
+          "label": "B-0602",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "B-06-03",
+          "label": "B-0603",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "B-06-04",
+          "label": "B-0604",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "B-06-05",
+          "label": "B-0605",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "B-06-06",
+          "label": "B-0606",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f07",
+      "title": "Tower B · Floor 7",
+      "image": "/media/plans/floor-b-07.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-07-01",
+          "label": "B-0701",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "B-07-02",
+          "label": "B-0702",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "B-07-03",
+          "label": "B-0703",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "B-07-04",
+          "label": "B-0704",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "B-07-05",
+          "label": "B-0705",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "B-07-06",
+          "label": "B-0706",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-b-f08",
+      "title": "Tower B · Floor 8",
+      "image": "/media/plans/floor-b-08.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "B-08-01",
+          "label": "B-0801",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "B-08-02",
+          "label": "B-0802",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "B-08-03",
+          "label": "B-0803",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "B-08-04",
+          "label": "B-0804",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        },
+        {
+          "id": "B-08-05",
+          "label": "B-0805",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "B-08-06",
+          "label": "B-0806",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f01",
+      "title": "Tower C · Floor 1",
+      "image": "/media/plans/floor-c-01.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-01-01",
+          "label": "C-0101",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "C-01-02",
+          "label": "C-0102",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "C-01-03",
+          "label": "C-0103",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "C-01-04",
+          "label": "C-0104",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "C-01-05",
+          "label": "C-0105",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "C-01-06",
+          "label": "C-0106",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f02",
+      "title": "Tower C · Floor 2",
+      "image": "/media/plans/floor-c-02.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-02-01",
+          "label": "C-0201",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "C-02-02",
+          "label": "C-0202",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "C-02-03",
+          "label": "C-0203",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "C-02-04",
+          "label": "C-0204",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "C-02-05",
+          "label": "C-0205",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "C-02-06",
+          "label": "C-0206",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f03",
+      "title": "Tower C · Floor 3",
+      "image": "/media/plans/floor-c-03.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-03-01",
+          "label": "C-0301",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "C-03-02",
+          "label": "C-0302",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "C-03-03",
+          "label": "C-0303",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "C-03-04",
+          "label": "C-0304",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "C-03-05",
+          "label": "C-0305",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "C-03-06",
+          "label": "C-0306",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f04",
+      "title": "Tower C · Floor 4",
+      "image": "/media/plans/floor-c-04.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-04-01",
+          "label": "C-0401",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "C-04-02",
+          "label": "C-0402",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "C-04-03",
+          "label": "C-0403",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "C-04-04",
+          "label": "C-0404",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "C-04-05",
+          "label": "C-0405",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "C-04-06",
+          "label": "C-0406",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f05",
+      "title": "Tower C · Floor 5",
+      "image": "/media/plans/floor-c-05.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-05-01",
+          "label": "C-0501",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "C-05-02",
+          "label": "C-0502",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "C-05-03",
+          "label": "C-0503",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "C-05-04",
+          "label": "C-0504",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "C-05-05",
+          "label": "C-0505",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "C-05-06",
+          "label": "C-0506",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f06",
+      "title": "Tower C · Floor 6",
+      "image": "/media/plans/floor-c-06.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-06-01",
+          "label": "C-0601",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "C-06-02",
+          "label": "C-0602",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "C-06-03",
+          "label": "C-0603",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "C-06-04",
+          "label": "C-0604",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "C-06-05",
+          "label": "C-0605",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "C-06-06",
+          "label": "C-0606",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f07",
+      "title": "Tower C · Floor 7",
+      "image": "/media/plans/floor-c-07.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-07-01",
+          "label": "C-0701",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "C-07-02",
+          "label": "C-0702",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "C-07-03",
+          "label": "C-0703",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "C-07-04",
+          "label": "C-0704",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "C-07-05",
+          "label": "C-0705",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "C-07-06",
+          "label": "C-0706",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-c-f08",
+      "title": "Tower C · Floor 8",
+      "image": "/media/plans/floor-c-08.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "C-08-01",
+          "label": "C-0801",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "C-08-02",
+          "label": "C-0802",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "C-08-03",
+          "label": "C-0803",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "C-08-04",
+          "label": "C-0804",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        },
+        {
+          "id": "C-08-05",
+          "label": "C-0805",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "C-08-06",
+          "label": "C-0806",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f01",
+      "title": "Tower D · Floor 1",
+      "image": "/media/plans/floor-d-01.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-01-01",
+          "label": "D-0101",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "D-01-02",
+          "label": "D-0102",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "D-01-03",
+          "label": "D-0103",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "D-01-04",
+          "label": "D-0104",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "D-01-05",
+          "label": "D-0105",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "D-01-06",
+          "label": "D-0106",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f02",
+      "title": "Tower D · Floor 2",
+      "image": "/media/plans/floor-d-02.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-02-01",
+          "label": "D-0201",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "D-02-02",
+          "label": "D-0202",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "D-02-03",
+          "label": "D-0203",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-b.webp"
+        },
+        {
+          "id": "D-02-04",
+          "label": "D-0204",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        },
+        {
+          "id": "D-02-05",
+          "label": "D-0205",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-st-a.webp"
+        },
+        {
+          "id": "D-02-06",
+          "label": "D-0206",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f03",
+      "title": "Tower D · Floor 3",
+      "image": "/media/plans/floor-d-03.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-03-01",
+          "label": "D-0301",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "D-03-02",
+          "label": "D-0302",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "D-03-03",
+          "label": "D-0303",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "D-03-04",
+          "label": "D-0304",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "D-03-05",
+          "label": "D-0305",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "D-03-06",
+          "label": "D-0306",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f04",
+      "title": "Tower D · Floor 4",
+      "image": "/media/plans/floor-d-04.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-04-01",
+          "label": "D-0401",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "D-04-02",
+          "label": "D-0402",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "D-04-03",
+          "label": "D-0403",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-d.webp"
+        },
+        {
+          "id": "D-04-04",
+          "label": "D-0404",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        },
+        {
+          "id": "D-04-05",
+          "label": "D-0405",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-a.webp"
+        },
+        {
+          "id": "D-04-06",
+          "label": "D-0406",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-a.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f05",
+      "title": "Tower D · Floor 5",
+      "image": "/media/plans/floor-d-05.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-05-01",
+          "label": "D-0501",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "D-05-02",
+          "label": "D-0502",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "D-05-03",
+          "label": "D-0503",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "D-05-04",
+          "label": "D-0504",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "D-05-05",
+          "label": "D-0505",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "D-05-06",
+          "label": "D-0506",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f06",
+      "title": "Tower D · Floor 6",
+      "image": "/media/plans/floor-d-06.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-06-01",
+          "label": "D-0601",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "D-06-02",
+          "label": "D-0602",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "D-06-03",
+          "label": "D-0603",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "D-06-04",
+          "label": "D-0604",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "D-06-05",
+          "label": "D-0605",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-1b-b.webp"
+        },
+        {
+          "id": "D-06-06",
+          "label": "D-0606",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f07",
+      "title": "Tower D · Floor 7",
+      "image": "/media/plans/floor-d-07.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-07-01",
+          "label": "D-0701",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "D-07-02",
+          "label": "D-0702",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "D-07-03",
+          "label": "D-0703",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-3b-b.webp"
+        },
+        {
+          "id": "D-07-04",
+          "label": "D-0704",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        },
+        {
+          "id": "D-07-05",
+          "label": "D-0705",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "D-07-06",
+          "label": "D-0706",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-3b-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "tower-d-f08",
+      "title": "Tower D · Floor 8",
+      "image": "/media/plans/floor-d-08.webp",
+      "width": 2000,
+      "height": 1200,
+      "style": {
+        "label": "always",
+        "labelColor": "#24211c",
+        "labelSize": 14,
+        "fillOpacity": 0.42,
+        "hoverFillOpacity": 0.7,
+        "strokeWidth": 2.5
+      },
+      "shapes": [
+        {
+          "id": "D-08-01",
+          "label": "D-0801",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              16.67
+            ],
+            [
+              39,
+              16.67
+            ],
+            [
+              39,
+              45
+            ],
+            [
+              8,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "D-08-02",
+          "label": "D-0802",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              16.67
+            ],
+            [
+              61,
+              16.67
+            ],
+            [
+              61,
+              45
+            ],
+            [
+              39,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "D-08-03",
+          "label": "D-0803",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              16.67
+            ],
+            [
+              92,
+              16.67
+            ],
+            [
+              92,
+              45
+            ],
+            [
+              61,
+              45
+            ]
+          ],
+          "image": "/media/plans/layout-ph-1.webp"
+        },
+        {
+          "id": "D-08-04",
+          "label": "D-0804",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              8,
+              55
+            ],
+            [
+              39,
+              55
+            ],
+            [
+              39,
+              83.33
+            ],
+            [
+              8,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        },
+        {
+          "id": "D-08-05",
+          "label": "D-0805",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              39,
+              55
+            ],
+            [
+              61,
+              55
+            ],
+            [
+              61,
+              83.33
+            ],
+            [
+              39,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-2b-a.webp"
+        },
+        {
+          "id": "D-08-06",
+          "label": "D-0806",
+          "kind": "polygon",
+          "category": "available",
+          "points": [
+            [
+              61,
+              55
+            ],
+            [
+              92,
+              55
+            ],
+            [
+              92,
+              83.33
+            ],
+            [
+              61,
+              83.33
+            ]
+          ],
+          "image": "/media/plans/layout-ph-2.webp"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "fillOpacity": 0.4,
+    "hoverFillOpacity": 0.68,
+    "strokeWidth": 2,
+    "label": "hover",
+    "labelSize": 13
+  }
+}
