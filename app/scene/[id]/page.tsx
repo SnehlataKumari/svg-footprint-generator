@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { InteractiveMap } from "@/components/viewer/interactive-map";
+import { InteractiveMap } from "@/components/organisms/viewer/interactive-map";
 import { getProject, getViewerProject } from "@/lib/project";
 
 /** Every scene is pre-rendered at build time; plot details refresh every minute. */
