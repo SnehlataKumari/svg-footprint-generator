@@ -19,7 +19,8 @@ import { Modal } from "@/components/organisms/common/modal";
 import { TopBar } from "@/components/organisms/editor/top-bar";
 import { Kbd } from "@/components/atoms/kbd";
 import { Toast } from "@/components/molecules/toast";
-import { BUTTON, INPUT, PRIMARY_BUTTON, SEGMENT, SEGMENTED, SEGMENT_ON } from "@/components/atoms/styles";
+import { Select } from "@/components/molecules/select";
+import { BUTTON, PRIMARY_BUTTON, SEGMENT, SEGMENTED, SEGMENT_ON } from "@/components/atoms/styles";
 import { type AligningState, type AlignState, type Detection, EditorCanvas, type ImageView, plottingSource, type Rect, sceneSource, type Tool } from "@/components/organisms/editor/canvas";
 import { JsonEditor, type JsonScope } from "@/components/organisms/editor/json-editor";
 import { ReferencePanel } from "@/components/organisms/editor/reference-panel";
@@ -971,10 +972,15 @@ export function Editor({ initialProject, initialSceneId }: { initialProject: Pro
                 )}
                 <label className="flex items-center gap-1.5 whitespace-nowrap">
                   Detect / wand read
-                  <select className={`${INPUT} h-7 w-auto`} value={traceFrom} onChange={(e) => setTraceFrom(e.target.value as "plotting" | "development")}>
-                    <option value="plotting">the reference image</option>
-                    <option value="development">your image</option>
-                  </select>
+                  <Select
+                    className="w-auto!"
+                    value={traceFrom}
+                    onChange={(v) => setTraceFrom(v as "plotting" | "development")}
+                    options={[
+                      { value: "plotting", label: "the reference image" },
+                      { value: "development", label: "your image" },
+                    ]}
+                  />
                 </label>
                 <button
                   type="button"

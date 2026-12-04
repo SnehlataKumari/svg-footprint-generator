@@ -13,6 +13,7 @@ import { Block } from "@/components/molecules/block";
 import { Hint } from "@/components/atoms/hint";
 import { PANEL, PanelHeader } from "@/components/molecules/panel-header";
 import { Slider } from "@/components/molecules/slider";
+import { Select } from "@/components/molecules/select";
 
 // Floating panels shown over the canvas while the Detect / Number / Wand tool
 // is active, and the Generate panel.
@@ -228,11 +229,11 @@ export function NumberPanel({ numbering, onChange, selectedCount, shapeCount, on
       </Block>
 
       <Block badge="B" title="Automatically">
-        <select className={INPUT} value={numbering.order} onChange={(e) => onChange({ ...numbering, order: e.target.value as ReadingOrder })}>
-          {READING_ORDERS.map((o) => (
-            <option key={o.id} value={o.id}>{o.label}</option>
-          ))}
-        </select>
+        <Select
+          value={numbering.order}
+          onChange={(v) => onChange({ ...numbering, order: v as ReadingOrder })}
+          options={READING_ORDERS.map((o) => ({ value: o.id, label: o.label }))}
+        />
         <div className="flex gap-2">
           <button type="button" className={`${BUTTON} flex-1`} disabled={!selectedCount} onClick={() => onAutoNumber("selected")}>
             Selected ({selectedCount})

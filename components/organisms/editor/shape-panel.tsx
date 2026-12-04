@@ -7,6 +7,7 @@ import { shapePath } from "@/lib/svg-export";
 import type { PlotStyle, Project, Scene, Shape } from "@/lib/types";
 import { BUTTON, INPUT, LABEL, LINK, LINK_MUTED, ROW } from "@/components/atoms/styles";
 import { Field } from "@/components/molecules/field";
+import { Select } from "@/components/molecules/select";
 import { IconPicker } from "./icon-picker";
 import { EmptyState } from "@/components/molecules/empty-state";
 import { Section } from "@/components/molecules/section";
@@ -144,12 +145,14 @@ export function ShapePanel({ project, scene, selected, onSelect, onChange, onSty
 
           <label className={ROW}>
             <span className={LABEL}>Category</span>
-            <select className={INPUT} value={common(selected, "category") as string} onChange={(e) => onChange({ category: e.target.value || undefined })}>
-              <option value="">{single || common(selected, "category") ? "— none —" : "— mixed —"}</option>
-              {project.categories.map((c) => (
-                <option key={c.id} value={c.id}>{c.label}</option>
-              ))}
-            </select>
+            <Select
+              value={(common(selected, "category") as string) ?? ""}
+              onChange={(v) => onChange({ category: v || undefined })}
+              options={[
+                { value: "", label: single || common(selected, "category") ? "— none —" : "— mixed —" },
+                ...project.categories.map((c) => ({ value: c.id, label: c.label })),
+              ]}
+            />
           </label>
 
           </Section>
@@ -198,14 +201,14 @@ export function ShapePanel({ project, scene, selected, onSelect, onChange, onSty
           <Section title="Link & content">
           <label className={ROW}>
             <span className={LABEL}>Opens scene</span>
-            <select className={INPUT} value={common(selected, "link") as string} onChange={(e) => onChange({ link: e.target.value || undefined })}>
-              <option value="">{single || common(selected, "link") ? "— none —" : "— mixed —"}</option>
-              {project.scenes
-                .filter((s) => s.id !== scene.id)
-                .map((s) => (
-                  <option key={s.id} value={s.id}>{s.title}</option>
-                ))}
-            </select>
+            <Select
+              value={(common(selected, "link") as string) ?? ""}
+              onChange={(v) => onChange({ link: v || undefined })}
+              options={[
+                { value: "", label: single || common(selected, "link") ? "— none —" : "— mixed —" },
+                ...project.scenes.filter((s) => s.id !== scene.id).map((s) => ({ value: s.id, label: s.title })),
+              ]}
+            />
           </label>
 
           {single && single.kind !== "pin" && <SvgPath scene={scene} shape={single} />}

@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import type { PlotStyle, Project } from "@/lib/types";
-import { INPUT, LABEL, SEGMENT, SEGMENTED, SEGMENT_ON } from "@/components/atoms/styles";
+import { LABEL, SEGMENT, SEGMENTED, SEGMENT_ON } from "@/components/atoms/styles";
 import { Section } from "@/components/molecules/section";
+import { Select } from "@/components/molecules/select";
 
 /**
  * How plots look in the viewer, without editing JSON: picks write the same
@@ -71,23 +72,27 @@ export function PlotLook({ project, sceneId, onChange }: { project: Project; sce
 
       <label className="block space-y-1">
         <span className={LABEL}>Show plots</span>
-        <select className={INPUT} value={preset ?? "custom"} onChange={(e) => write(PRESETS.find((p) => p.id === e.target.value)!.style)}>
-          {PRESETS.map((p) => (
-            <option key={p.id} value={p.id}>
-              {p.label}
-            </option>
-          ))}
-          {!preset && <option value="custom">Custom (set in JSON)</option>}
-        </select>
+        <Select
+          value={preset ?? "custom"}
+          onChange={(v) => write(PRESETS.find((p) => p.id === v)!.style)}
+          options={[
+            ...PRESETS.map((p) => ({ value: p.id, label: p.label })),
+            ...(preset ? [] : [{ value: "custom", label: "Custom (set in JSON)" }]),
+          ]}
+        />
       </label>
 
       <label className="block space-y-1">
         <span className={LABEL}>Plot names</span>
-        <select className={INPUT} value={style.label ?? "hover"} onChange={(e) => write({ label: e.target.value as PlotStyle["label"] })}>
-          <option value="hover">In a tooltip on hover</option>
-          <option value="always">Always written on the map</option>
-          <option value="none">Never</option>
-        </select>
+        <Select
+          value={style.label ?? "hover"}
+          onChange={(v) => write({ label: v as PlotStyle["label"] })}
+          options={[
+            { value: "hover", label: "In a tooltip on hover" },
+            { value: "always", label: "Always written on the map" },
+            { value: "none", label: "Never" },
+          ]}
+        />
       </label>
 
       <div className="space-y-1">

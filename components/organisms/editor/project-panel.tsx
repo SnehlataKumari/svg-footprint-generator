@@ -15,6 +15,7 @@ import { PlotLook } from "./plot-look";
 import { ProjectSwitcher } from "./project-switcher";
 import { Modal } from "@/components/organisms/common/modal";
 import { Section } from "@/components/molecules/section";
+import { Select } from "@/components/molecules/select";
 import { PanelTabs, tabPanelProps } from "@/components/molecules/panel-tabs";
 
 interface Props {
@@ -164,12 +165,13 @@ export function ProjectPanel({ project, sceneId, onSelectScene, onChange, onStat
         <Field label="Title" value={project.title} onCommit={(title) => onChange({ ...project, title })} />
         <label className={ROW}>
           <span className={LABEL}>Start scene</span>
-          <select className={INPUT} value={project.startScene} disabled={project.scenes.length === 0} onChange={(e) => onChange({ ...project, startScene: e.target.value })}>
-            {project.scenes.length === 0 && <option value="">No scenes yet</option>}
-            {project.scenes.map((s) => (
-              <option key={s.id} value={s.id}>{s.title}</option>
-            ))}
-          </select>
+          <Select
+            value={project.startScene}
+            disabled={project.scenes.length === 0}
+            placeholder="No scenes yet"
+            onChange={(v) => onChange({ ...project, startScene: v })}
+            options={project.scenes.map((s) => ({ value: s.id, label: s.title }))}
+          />
         </label>
       </Section>
 

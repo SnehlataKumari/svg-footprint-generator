@@ -792,12 +792,22 @@ export function EditorCanvas(props: Props) {
             scene.shapes
               .filter((s) => s.kind !== "pin")
               .map((s) => {
-                const [x, y] = centroid(s.points);
+                // Box the label to its shape so it ellipsizes instead of spilling over neighbours.
+                const xs = s.points.map((p) => p[0]);
+                const ys = s.points.map((p) => p[1]);
+                const left = Math.min(...xs);
+                const top = Math.min(...ys);
+                const w = Math.max(...xs) - left;
+                const h = Math.max(...ys) - top;
                 return (
-                  <div key={s.id} className="pointer-events-none absolute" style={{ left: `${x}%`, top: `${y}%` }}>
+                  <div
+                    key={s.id}
+                    className="pointer-events-none absolute flex items-center justify-center"
+                    style={{ left: `${left}%`, top: `${top}%`, width: `${w}%`, height: `${h}%` }}
+                  >
                     <div
-                      className={`rounded px-1 text-[10px] whitespace-nowrap text-white ${tool === "number" ? "bg-action/90" : "bg-black/60"}`}
-                      style={counter}
+                      className={`shrink-0 overflow-hidden rounded px-1 text-[10px] text-ellipsis whitespace-nowrap text-white ${tool === "number" ? "bg-action/90" : "bg-black/60"}`}
+                      style={{ transform: `scale(${1 / k})`, maxWidth: `${k * 100}%` }}
                     >
                       {s.id}
                     </div>

@@ -3,6 +3,28 @@
 What changed in this project and why — newest first. Add an entry with every
 change (see `CLAUDE.md` → Commits & history).
 
+## 2026-12-04 — Shape labels no longer squeezed to one letter
+Labels on the editor canvas were boxed to their shape, but the max width was
+`w * k` percent of an already shape-sized box, so they collapsed to a sliver
+showing only the first letter ("N"). The max width is now the shape's width
+(`k * 100%` before the zoom cancel), so the ID shows in full and only ellipsizes
+when it truly doesn't fit. Files: `components/organisms/editor/canvas.tsx`.
+
+## 2026-12-04 — Dropdowns open next to their field
+The browser's native `<select>` popup could open far from the field (bottom
+right of the window, oversized). Replaced all seven with a new `Select`
+molecule: a button that opens a listbox positioned under the field (flips above
+near the bottom edge), with a tick on the current value and arrow / Home / End /
+Enter / Escape keys. Files: `components/molecules/select.tsx` (new),
+`shape-panel.tsx`, `tool-panels.tsx`, `plot-look.tsx`, `project-panel.tsx`,
+`templates/editor/editor.tsx`.
+
+## 2026-12-04 — Canvas labels stay inside their shapes
+Shape labels (Labels switch / Number tool) were fixed-size pills centred on the
+shape, so on small or closely packed plots they ran into each other. Each label
+now sits in a box matching its shape's bounds and ellipsizes when the shape is
+narrower than the text; zooming in reveals the full ID. Files: `components/organisms/editor/canvas.tsx`.
+
 ## 2026-12-04 — Top bar extracted into its own organism
 The editor's top bar (brand, panel toggles, project / scene name and saved
 chip, Labels switch, Align SVG, Facilities, undo / redo, JSON menu, preview,
