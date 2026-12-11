@@ -2,9 +2,9 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const UPLOAD_DIR = path.join(process.cwd(), "public", "scenes");
-const ALLOWED = /\.(png|jpe?g|webp|avif|gif|svg)$/i;
+const ALLOWED = /\.(png|jpe?g|webp|avif|gif|svg|mp4|webm)$/i;
 
-/** Editor image upload: saves the file into public/scenes/ and returns its
+/** Editor image (or scene video) upload: saves the file into public/scenes/ and returns its
  *  public URL. Dev only. An existing file with the same name is replaced. */
 export async function POST(request: Request) {
   if (process.env.NODE_ENV !== "development") {
@@ -15,7 +15,7 @@ export async function POST(request: Request) {
 
   // Keep the name readable but safe: no directories, no odd characters.
   const name = path.basename(file.name).toLowerCase().replace(/[^a-z0-9._-]+/g, "-");
-  if (!ALLOWED.test(name)) return Response.json({ error: "Unsupported image type" }, { status: 400 });
+  if (!ALLOWED.test(name)) return Response.json({ error: "Unsupported file type" }, { status: 400 });
 
   await mkdir(UPLOAD_DIR, { recursive: true });
   await writeFile(path.join(UPLOAD_DIR, name), Buffer.from(await file.arrayBuffer()));

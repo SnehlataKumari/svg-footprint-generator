@@ -448,6 +448,12 @@ Examples:
   from the masterplan at the same scale).
 - To replace an image later (new render) use *Scene settings → Replace image*;
   shapes are kept. Keep the same aspect ratio or shapes will be off.
+- **Video scenes** (e.g. a façade clip from a fixed camera): *Scene settings →
+  Video → + Add video* (MP4 or WebM). It plays muted and on a loop over the
+  image, in the editor and for visitors, with the areas on top. Use the clip's
+  **first frame as the scene image**: areas are traced on it, and it shows while
+  the video loads. Saved as `video` on the scene; in the hosted editor it is
+  stored in the browser like images and included in *Download backup*.
 
 ---
 

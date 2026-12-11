@@ -16,6 +16,18 @@ export async function uploadImage(file: File): Promise<{ src: string; width: num
   return { src: data.src, ...(await measure(`${data.src}?v=${Date.now()}`)) };
 }
 
+/** Uploads a scene video (MP4 / WebM) the same way as uploadImage; returns its src. */
+export async function uploadVideo(file: File): Promise<string> {
+  if (!/^video\/(mp4|webm)$/.test(file.type)) throw new Error("Use an MP4 or WebM video");
+  if (editorStorage() === "browser") return storeImage(file, file.name);
+  const body = new FormData();
+  body.append("file", file);
+  const res = await fetch("/api/upload", { method: "POST", body });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error ?? "Upload failed");
+  return `${data.src}?v=${Date.now()}`;
+}
+
 const measure = (url: string) =>
   new Promise<{ width: number; height: number }>((resolve, reject) => {
     const img = new Image();

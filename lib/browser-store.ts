@@ -77,7 +77,8 @@ export async function storeImage(file: Blob, name: string): Promise<string> {
   return src;
 }
 
-const imagesOf = (p: Project) => p.scenes.flatMap((s) => [s.image, s.trace?.image ?? ""]).filter((src) => src.startsWith(LOCAL_PREFIX));
+/** Every browser-stored file the project uses: images and scene videos. */
+const imagesOf = (p: Project) => p.scenes.flatMap((s) => [s.image, s.trace?.image ?? "", s.video ?? ""]).filter((src) => src.startsWith(LOCAL_PREFIX));
 
 /** Makes the project's stored images loadable (call before showing it). */
 export async function loadImages(p: Project) {

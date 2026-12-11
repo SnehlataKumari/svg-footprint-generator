@@ -13,6 +13,7 @@ import { IconPicker } from "./icon-picker";
 import { PlotDetails } from "./plot-details";
 import { PlotLook } from "./plot-look";
 import { ProjectSwitcher } from "./project-switcher";
+import { SceneVideoField } from "./scene-video-field";
 import { Modal } from "@/components/organisms/common/modal";
 import { Section } from "@/components/molecules/section";
 import { Select } from "@/components/molecules/select";
@@ -219,6 +220,7 @@ export function ProjectPanel({ project, sceneId, onSelectScene, onChange, onStat
             <p className="truncate text-[11px] text-ink-48" title={scene.image}>
               {scene.width}×{scene.height}px · {scene.image}
             </p>
+            <SceneVideoField video={scene.video} onChange={(video) => setScene({ video })} onStatus={onStatus} />
             <div className="flex gap-2">
               <label className={`${BUTTON} flex-1`}>
                 <ImageUp className="size-3.5" aria-hidden />

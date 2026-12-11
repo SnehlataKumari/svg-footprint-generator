@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { applyAffine, composeAffine, rotationDelta, scaleDelta, svgMatrix } from "@/lib/affine";
 import { ErrorState } from "@/components/molecules/error-state";
 import { imageUrl } from "@/lib/browser-store";
+import { SceneVideo } from "@/components/atoms/scene-video";
 import { boundingBox, centroid, pointInPolygon, round2, toSvgPoints } from "@/lib/geometry";
 import { applyBox, type ImportedSvg, type PlacementBox } from "@/lib/svg-import";
 import { type DetectOptions, detectByComparison, traceRegion } from "@/lib/trace";
@@ -668,6 +669,7 @@ export function EditorCanvas(props: Props) {
               className="absolute inset-0 h-full w-full"
             />
           )}
+          {scene.video && (imageView !== "plotting" || !plotting) && <SceneVideo src={scene.video} />}
 
           {/* Reference image, placed on the scene image by its fit */}
           {plotting && mapper && imageView !== "development" && (

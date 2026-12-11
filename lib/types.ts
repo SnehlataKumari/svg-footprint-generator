@@ -143,6 +143,11 @@ export interface Scene {
   /** Natural pixel size of the image — needed to keep its aspect ratio. */
   width: number;
   height: number;
+  /** Optional looping video played over the image (muted, from a fixed
+   *  camera, e.g. a façade clip). `image` should be its first frame: shapes
+   *  are traced on it and it shows while the video loads. Path under /public,
+   *  absolute URL, or `local:` in the hosted editor. */
+  video?: string;
   shapes: Shape[];
   /** Optional plotting image to detect / trace plots from (editor only). */
   trace?: TraceImage;

@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ErrorState } from "@/components/molecules/error-state";
 import { Spinner } from "@/components/atoms/spinner";
 import { imageUrl } from "@/lib/browser-store";
+import { SceneVideo } from "@/components/atoms/scene-video";
 import { boundingBox, centroid } from "@/lib/geometry";
 import { ancestry } from "@/lib/scene-tree";
 import { categoryColor, resolveStyle } from "@/lib/style";
@@ -173,6 +174,7 @@ export function SceneViewer({ project, sceneId, onNavigate, onPrefetch, globalKe
               }}
               className={`absolute inset-0 h-full w-full transition-opacity duration-300 ${loaded && !failed ? "opacity-100" : "opacity-0"}`}
             />
+            {scene.video && <SceneVideo src={scene.video} />}
             <ShapeLayer
               shapes={visibleShapes}
               styleOf={styleOf}

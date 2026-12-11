@@ -3,6 +3,21 @@
 What changed in this project and why — newest first. Add an entry with every
 change (see `CLAUDE.md` → Commits & history).
 
+## 2026-12-11 — Scenes can play a looping video
+
+A scene can now have an optional `video` (MP4 / WebM): it plays muted, on a loop,
+over the scene image in the editor canvas and in the viewer / preview, with the
+areas drawn on top. Made for façade clips from a fixed camera (the POC site's
+Lumen Ridge towers), where the image is the clip's first frame and the areas
+are traced on it. *Scene settings → Video* adds, replaces or removes it; the
+hosted editor stores it in the browser like images, and backups include it.
+
+Files: `lib/types.ts` (`Scene.video`), `lib/browser-store.ts` (videos counted
+with a project's stored files), `lib/scene-image.ts` (`uploadVideo`),
+`app/api/upload/route.ts` (accepts .mp4 / .webm), `components/atoms/scene-video.tsx`,
+`components/organisms/editor/scene-video-field.tsx`, `project-panel.tsx`,
+`canvas.tsx`, `viewer/scene-viewer.tsx`, README.
+
 ## 2026-12-04 — Azure Marina: real photos for the master plan and towers
 
 The master plan and the four tower scenes were drawn illustrations; they now use
